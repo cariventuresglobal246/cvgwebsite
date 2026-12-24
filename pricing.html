@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="assets/cariventures-globe.png">
+  <meta name="description" content="CariVentures Global — Caribbean-developed generative and agentic artificial intelligence.">
+  <title>CariVentures Global | Pricing</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --black: #050509;
+      --navy: #030b28;
+      --cyan: #08a7c7;
+      --cyan-dark: #08738e;
+      --red: #d40d13;
+      --white: #ffffff;
+      --muted: #4f555e;
+      --line: #e6e8eb;
+      --footer: #08758f;
+      --content: 1246px;
+      --wide: 1440px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--black);
+      background: var(--white);
+      font-family: "Poppins", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button,
+    input {
+      font: inherit;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .container {
+      width: min(var(--wide), calc(100% - 63px));
+      margin-inline: auto;
+    }
+
+    /* Header */
+    .site-header {
+      position: relative;
+      z-index: 20;
+      min-height: 51px;
+      border-top: 3px solid #11151b;
+      background: #fff;
+    }
+
+    .header-inner {
+      min-height: 46.5px;
+      padding-top: 10px;
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 36px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 22.5px;
+      justify-self: start;
+      font-size: 19.5px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .brand img {
+      width: 42px;
+      height: 42px;
+      object-fit: contain;
+    }
+
+    .desktop-nav {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 45px;
+      font-size: 15px;
+      font-weight: 600;
+    }
+
+    .desktop-nav a {
+      transition: color .2s ease;
+    }
+
+    .desktop-nav a:hover {
+      color: var(--cyan);
+    }
+
+    .top-cta {
+      justify-self: end;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-width: 150px;
+      height: 48px;
+      padding: 0 18px 0 12px;
+      border-radius: 1498.5px;
+      border: 1px solid #f0dfbf;
+      background: #fffafa;
+      color: #302515;
+      font-size: 13.5px;
+      font-weight: 700;
+      box-shadow: 0 7px 18px rgba(77, 55, 24, .18), 0 2px 5px rgba(77, 55, 24, .10);
+      transition: transform .2s ease, filter .2s ease;
+    }
+
+    .top-cta img {
+      width: auto;
+      height: 44px;
+      object-fit: contain;
+    }
+
+    .top-cta:hover,
+    .primary-button:hover,
+    .showcase-button:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.06);
+    }
+
+    .menu-button {
+      display: none;
+      width: 52.5px;
+      height: 52.5px;
+      border: 0;
+      border-radius: 12px;
+      background: transparent;
+      cursor: pointer;
+    }
+
+    .menu-button span,
+    .menu-button::before,
+    .menu-button::after {
+      content: "";
+      display: block;
+      width: 30px;
+      height: 2px;
+      margin: 6px auto;
+      background: #111;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 117px 0 34.5px;
+      background: #fff;
+    }
+
+    .hero-inner {
+      width: min(var(--content), calc(100% - 63px));
+      margin-inline: auto;
+    }
+
+    .hero h1 {
+      max-width: 1095px;
+      margin: 0;
+      font-size: clamp(52.5px, 4vw, 72px);
+      line-height: 1.31;
+      letter-spacing: -.032em;
+      font-weight: 600;
+    }
+
+    .hero-copy {
+      max-width: 997.5px;
+      margin: 27px auto 0;
+      color: #111219;
+      font-size: 15px;
+      line-height: 1.95;
+    }
+
+    .primary-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 138px;
+      height: 46.5px;
+      margin-top: 55.5px;
+      padding: 0 27px;
+      border-radius: 1498.5px;
+      color: #fff;
+      background: var(--cyan);
+      font-size: 13.5px;
+      font-weight: 600;
+      transition: transform .2s ease, filter .2s ease;
+    }
+
+    .hero-divider {
+      width: min(var(--wide), calc(100% - 63px));
+      height: 1px;
+      margin: 34.5px auto 0;
+      background: var(--line);
+    }
+
+    /* About */
+    .about {
+      padding: 141px 0 76.5px;
+      background: #fff;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 315px 1fr;
+      align-items: center;
+      gap: 93px;
+      width: min(var(--content), calc(100% - 63px));
+      margin-inline: auto;
+    }
+
+    .about-logo {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .about-logo img {
+      width: 198px;
+      height: 198px;
+      object-fit: contain;
+    }
+
+    .about-copy h2 {
+      margin: 0 0 12px;
+      color: #3a4148;
+      font-size: 19.5px;
+      line-height: 1.3;
+      font-weight: 500;
+      letter-spacing: .015em;
+      text-transform: uppercase;
+    }
+
+    .about-copy p {
+      max-width: 802.5px;
+      margin: 0;
+      color: #59616a;
+      font-size: 14.3px;
+      line-height: 1.85;
+    }
+
+    /* Showcase */
+    .showcase {
+      min-height: 555px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 81px 30px;
+      color: #fff;
+      background: var(--red);
+      text-align: center;
+    }
+
+    .showcase-label {
+      display: inline-block;
+      margin-bottom: 16.5px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid rgba(255,255,255,.7);
+      font-size: 15px;
+      font-weight: 400;
+      text-transform: uppercase;
+    }
+
+    .showcase h2 {
+      margin: 0;
+      font-size: 45px;
+      line-height: 1.2;
+      font-weight: 700;
+    }
+
+    .showcase-copy {
+      margin: 27px 0 0;
+      font-size: 13.5px;
+      line-height: 1.9;
+    }
+
+    .live {
+      margin: 30px 0 0;
+      font-size: 13.5px;
+      font-weight: 700;
+    }
+
+    .showcase-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 216px;
+      height: 60px;
+      margin-top: 30px;
+      padding: 0 25.5px;
+      border-radius: 6px;
+      color: #fff;
+      background: #02081d;
+      font-size: 15px;
+      font-weight: 600;
+      transition: transform .2s ease, filter .2s ease;
+    }
+
+    /* Solutions */
+    .solutions {
+      padding: 126px 0 150px;
+      background: #fff;
+    }
+
+    .solutions-grid {
+      display: grid;
+      grid-template-columns: .85fr 1.15fr;
+      gap: 105px;
+      width: min(var(--content), calc(100% - 63px));
+      margin-inline: auto;
+      align-items: start;
+    }
+
+    .solutions-copy h2 {
+      max-width: 465px;
+      margin: 0 0 31.5px;
+      font-size: 42px;
+      line-height: 1.05;
+      letter-spacing: -.025em;
+      font-weight: 700;
+    }
+
+    .solutions-copy p {
+      margin: 0 0 33px;
+      color: #11131a;
+      font-size: 13.2px;
+      line-height: 2.02;
+      text-align: justify;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 21px;
+    }
+
+    .feature-card {
+      min-height: 375px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 45px 36px;
+      border-radius: 24px;
+      color: #fff;
+      background: var(--cyan);
+      text-align: center;
+      box-shadow: 7.5px 9px 0 rgba(0,0,0,.11);
+    }
+
+    .feature-icon {
+      width: 37.5px;
+      height: 37.5px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 30px;
+      font-size: 31.5px;
+      line-height: 1;
+    }
+
+    .feature-card h3 {
+      margin: 0 0 21px;
+      font-size: 18px;
+      line-height: 1.15;
+      font-weight: 600;
+      text-transform: capitalize;
+    }
+
+    .feature-card p {
+      margin: 0;
+      font-size: 12.8px;
+      line-height: 1.9;
+    }
+
+    /* Footer */
+    .site-footer {
+      color: #fff;
+      background: var(--footer);
+    }
+
+    .footer-main {
+      padding: 102px 0 60px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.25fr .55fr 1fr;
+      gap: 142.5px;
+      width: min(var(--content), calc(100% - 63px));
+      margin-inline: auto;
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 13.5px;
+      margin-bottom: 25.5px;
+    }
+
+    .footer-brand-text {
+      font-size: 78px;
+      line-height: .8;
+      font-weight: 600;
+      letter-spacing: -.05em;
+    }
+
+    .footer-brand img {
+      width: 108px;
+      height: 108px;
+      object-fit: contain;
+    }
+
+    .footer-subtitle {
+      margin-top: 12px;
+      font-size: 13.5px;
+    }
+
+    .footer-about p {
+      max-width: 495px;
+      margin: 0;
+      font-size: 13.2px;
+      line-height: 2.05;
+    }
+
+    .footer-links {
+      display: grid;
+      align-content: start;
+      gap: 19.5px;
+      padding-top: 6px;
+      font-size: 13.5px;
+    }
+
+    .newsletter h3 {
+      margin: 0 0 25.5px;
+      font-size: 16.5px;
+      font-weight: 600;
+    }
+
+    .subscribe-form {
+      display: flex;
+      align-items: center;
+      height: 51px;
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,.55);
+      border-radius: 1498.5px;
+    }
+
+    .subscribe-form input {
+      min-width: 0;
+      flex: 1;
+      height: 100%;
+      padding: 0 21px;
+      border: 0;
+      outline: 0;
+      color: #fff;
+      background: transparent;
+      font-size: 12px;
+    }
+
+    .subscribe-form input::placeholder {
+      color: rgba(255,255,255,.92);
+    }
+
+    .subscribe-form button {
+      align-self: stretch;
+      padding: 0 27px;
+      border: 0;
+      border-left: 1px solid rgba(255,255,255,.55);
+      color: #fff;
+      background: transparent;
+      font-size: 12px;
+      cursor: pointer;
+    }
+
+    .newsletter p {
+      margin: 25.5px 0 0;
+      font-size: 12px;
+      line-height: 1.75;
+    }
+
+    .footer-rule {
+      width: min(var(--content), calc(100% - 63px));
+      height: 1px;
+      margin: 54px auto 0;
+      background: rgba(255,255,255,.12);
+    }
+
+    .copyright {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 42px;
+      color: rgba(255,255,255,.78);
+      background: #02051a;
+      font-size: 10.5px;
+    }
+
+    .cookie-button {
+      position: fixed;
+      z-index: 30;
+      left: 10.5px;
+      bottom: 10.5px;
+      display: grid;
+      width: 46.5px;
+      height: 46.5px;
+      place-items: center;
+      border: 2px solid #fff;
+      border-radius: 50%;
+      color: #fff;
+      background: #4054df;
+      box-shadow: 0 6px 19.5px rgba(0,0,0,.22);
+      font-size: 22.5px;
+      cursor: pointer;
+    }
+
+    /* Entrance animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity .7s ease, transform .7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 1140px) {
+      .header-inner {
+        grid-template-columns: 1fr auto auto;
+      }
+
+      .desktop-nav {
+        position: absolute;
+        top: 51px;
+        left: 0;
+        right: 0;
+        display: none;
+        flex-direction: column;
+        gap: 0;
+        padding: 18px 30px;
+        border-top: 1px solid #eee;
+        background: #fff;
+        box-shadow: 0 12px 27px rgba(0,0,0,.08);
+      }
+
+      .desktop-nav.open {
+        display: flex;
+      }
+
+      .desktop-nav a {
+        width: 100%;
+        padding: 16.5px 0;
+        text-align: center;
+      }
+
+      .menu-button {
+        display: block;
+      }
+
+      .hero {
+        padding-top: 87px;
+      }
+
+      .hero h1 {
+        font-size: 55.5px;
+        line-height: 1.2;
+      }
+
+      .hero-copy {
+        margin-inline: 0;
+      }
+
+      .about {
+        padding-top: 102px;
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 42px;
+        text-align: center;
+      }
+
+      .about-copy p {
+        margin-inline: auto;
+      }
+
+      .solutions-grid {
+        grid-template-columns: 1fr;
+        gap: 72px;
+      }
+
+      .solutions-copy h2 {
+        max-width: none;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 63px;
+      }
+
+      .footer-brand-text {
+        font-size: 66px;
+      }
+    }
+
+    @media (max-width: 780px) {
+      .container,
+      .hero-inner,
+      .hero-divider,
+      .about-grid,
+      .solutions-grid,
+      .footer-grid,
+      .footer-rule {
+        width: min(100% - 42px, var(--wide));
+      }
+
+      .brand span {
+        font-size: 16.5px;
+      }
+
+      .top-cta {
+        display: inline-flex;
+        min-width: 118px;
+        height: 42px;
+        gap: 7px;
+        padding: 0 13px 0 9px;
+        font-size: 12px;
+      }
+
+      .top-cta img {
+        height: 38px;
+      }
+
+      .header-inner {
+        gap: 10px;
+      }
+
+      .hero h1 {
+        font-size: 48px;
+      }
+
+      .feature-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .feature-card {
+        min-height: 330px;
+      }
+
+      .showcase {
+        min-height: 495px;
+      }
+
+      .footer-main {
+        padding-top: 78px;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .brand span { display: none; }
+      .brand { gap: 0; }
+      .menu-button { width: 42px; height: 42px; }
+      .menu-button span,
+      .menu-button::before,
+      .menu-button::after { width: 25px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="CariVentures Global home">
+        <img src="assets/cariventures-globe.png" alt="">
+        <span>CariVentures Global</span>
+      </a>
+
+      <nav class="desktop-nav" id="mainNav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="pricing.html" aria-current="page">Pricing</a>
+      </nav>
+
+      <a class="top-cta" href="https://isleai.net" target="_blank" rel="noopener">
+        <img src="isle.png" alt="">
+        <span>Join Now</span>
+      </a>
+
+      <button class="menu-button" id="menuButton" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+    <main>
+    <style>
+      .pricing { padding: 120px 0; background: #fff; }
+      .pricing-inner { max-width: 1246px; margin: 0 auto; }
+      .pricing-header { text-align: center; margin-bottom: 60px; }
+      .pricing-header h2 { font-size: 60px; font-weight: 700; margin: 0 0 22.5px; color: #111; }
+      .pricing-header p { font-size: 21px; color: #444; max-width: 900px; margin: 0 auto; line-height: 1.6; }
+      .pricing-notice { display: flex; align-items: flex-start; gap: 16px; max-width: 900px; margin: 0 auto 36px; padding: 22px 26px; border: 1px solid #ead9b8; border-radius: 18px; color: #3b2d18; background: #fffafa; box-shadow: 0 10px 28px rgba(77,55,24,.12); }
+      .pricing-notice-icon { flex: 0 0 auto; display: grid; width: 34px; height: 34px; place-items: center; border-radius: 50%; color: #fff; background: #08a7c7; font-weight: 800; }
+      .pricing-notice strong { display: block; margin-bottom: 4px; color: #17130d; font-size: 17px; }
+      .pricing-notice p { margin: 0; font-size: 16px; line-height: 1.6; }
+      .currency-toggle { text-align: center; margin-bottom: 45px; background: #f1f3f5; display: inline-flex; border-radius: 45px; padding: 7.5px; left: 50%; position: relative; transform: translateX(-50%); }
+      .currency-toggle button { background-color: transparent; color: #111; border: none; padding: 12px 36px; border-radius: 30px; font-weight: 600; font-size: 21px; cursor: pointer; transition: all 0.3s ease; }
+      .currency-toggle button.active { background-color: #02051a; color: #fff; }
+      .table-responsive { overflow-x: auto; }
+      .pricing-table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #e1e4e8; }
+      .pricing-table thead th { padding: 30px; font-weight: 600; font-size: 19.5px; border: 1px solid #e1e4e8; color: #fff; background-color: #11131e; }
+      .pricing-table thead th.highlight { background-color: #08a7c7; color: #021016; }
+      .pricing-table tbody td { padding: 24px; text-align: center; border: 1px solid #e1e4e8; font-size: 18px; color: #333; }
+      .pricing-table tbody td:first-child { text-align: left; font-weight: 500; color: #555; }
+      .pricing-table td.cross { color: #d40d13; }
+      .pricing-table td.highlight { background-color: #08a7c7; color: #021016; font-weight: 700; }
+      .agent-feature-button { border: 0; padding: 0; background: transparent; color: #087f99; font: inherit; font-weight: 700; text-align: left; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+      .agent-feature-button:hover, .agent-feature-button:focus-visible { color: #04596c; }
+      .feature-dialog { width: min(720px, calc(100% - 32px)); max-height: min(760px, calc(100vh - 32px)); padding: 0; border: 0; border-radius: 24px; box-shadow: 0 24px 80px rgba(0,0,0,.28); overflow: hidden; }
+      .feature-dialog::backdrop { background: rgba(2,5,26,.72); backdrop-filter: blur(3px); }
+      .feature-dialog-card { padding: 34px; background: #fff; }
+      .feature-dialog-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 24px; margin-bottom: 22px; }
+      .feature-dialog-head h3 { margin: 0 0 7px; color: #11131e; font-size: 30px; }
+      .feature-dialog-head p { margin: 0; color: #5c6470; line-height: 1.55; }
+      .feature-dialog-close { flex: 0 0 auto; width: 42px; height: 42px; border: 0; border-radius: 50%; background: #eef2f4; color: #11131e; font-size: 28px; line-height: 1; cursor: pointer; }
+      .feature-dialog-list { margin: 0; padding-left: 22px; columns: 2; column-gap: 42px; color: #303640; }
+      .feature-dialog-list li { margin: 0 0 12px; break-inside: avoid; line-height: 1.45; }
+      @media screen and (max-width: 1152px) { .pricing-table th, .pricing-table td { padding: 18px 12px; font-size: 19.5px; } }
+      @media screen and (max-width: 650px) { .feature-dialog-card { padding: 25px 20px; } .feature-dialog-list { columns: 1; } .feature-dialog-head h3 { font-size: 25px; } }
+    </style>
+
+    <section class="pricing">
+      <div class="container pricing-inner reveal">
+        <div class="pricing-header">
+          <h2 data-wow-delay="200ms" data-wow-duration="1000ms">Our Pricing Plan</h2>
+          <p data-wow-delay="400ms" data-wow-duration="1000ms">Choose ISLEAI™ for unparalleled customer service, where innovation meets efficiency to redefine your support experience.</p>
+        </div>
+
+        <aside class="pricing-notice" role="note" aria-label="Payment availability notice">
+          <span class="pricing-notice-icon" aria-hidden="true">i</span>
+          <div>
+            <strong>Payment Notice</strong>
+            <p>We are not accepting payments yet. All features are accessible until we begin accepting payments.</p>
+          </div>
+        </aside>
+
+        <div class="currency-toggle">
+          <button class="active" onclick="setCurrency('BBD')" id="btn-bbd">BBD</button>
+          <button onclick="setCurrency('USD')" id="btn-usd">USD</button>
+        </div>
+
+        <div class="table-responsive">
+          <table class="pricing-table">
+            <thead>
+              <tr class="price-headers">
+                <th>Feature</th>
+                <th>Basic</th>
+                <th>Beginner</th>
+                <th class="highlight">Pro <br> <span style="font-size: 0.8em; font-weight: normal;">(Best Value)</span></th>
+                <th>Enterprise</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Email Support</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+              <tr><td>Text Input</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+              <tr><td>Image Input</td><td class="cross">✕</td><td>✓</td><td>✓</td><td>✓</td></tr>
+              <tr><td>Reduced Ads</td><td class="cross">✕</td><td>✓</td><td>✓</td><td>✓</td></tr>
+              <tr><td><button class="agent-feature-button" type="button" data-agent="general">General Agent</button></td><td>Text only</td><td>Text + images</td><td>Full access</td><td>Full access</td></tr>
+              <tr><td><button class="agent-feature-button" type="button" data-agent="leisure">Leisure Agent</button></td><td class="cross">✕</td><td>Full access</td><td>Full access</td><td>Full access</td></tr>
+              <tr><td><button class="agent-feature-button" type="button" data-agent="bills">Bills Agent</button></td><td>Limited</td><td>Full, no Fin Lit</td><td>Full + Fin Lit</td><td>Full + Fin Lit</td></tr>
+              <tr><td>Financial Literacy Education</td><td class="cross">✕</td><td class="cross">✕</td><td>✓</td><td>✓</td></tr>
+              <tr><td>Agent Avatars</td><td class="cross">✕</td><td class="cross">✕</td><td>✓</td><td>✓</td></tr>
+              <tr><td><button class="agent-feature-button" type="button" data-agent="provider">Service Provider Dashboard</button></td><td class="cross">✕</td><td class="cross">✕</td><td class="cross">✕</td><td>✓</td></tr>
+              <tr><td>Monthly Price</td><td id="price-basic">Free</td><td id="price-beginner">BBD $10</td><td id="price-pro" class="highlight">BBD $20</td><td id="price-enterprise">As Needed</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <dialog class="feature-dialog" id="featureDialog" aria-labelledby="featureDialogTitle">
+      <div class="feature-dialog-card">
+        <div class="feature-dialog-head">
+          <div><h3 id="featureDialogTitle"></h3><p id="featureDialogIntro"></p></div>
+          <button class="feature-dialog-close" id="featureDialogClose" type="button" aria-label="Close feature details">&times;</button>
+        </div>
+        <ul class="feature-dialog-list" id="featureDialogList"></ul>
+      </div>
+    </dialog>
+
+    <script>
+      function setCurrency(currency) {
+        const btnBbd = document.getElementById('btn-bbd');
+        const btnUsd = document.getElementById('btn-usd');
+        const priceBeginner = document.getElementById('price-beginner');
+        const pricePro = document.getElementById('price-pro');
+        if (currency === 'BBD') {
+          btnBbd.classList.add('active');
+          btnUsd.classList.remove('active');
+          priceBeginner.innerText = 'BBD $10';
+          pricePro.innerText = 'BBD $20';
+        } else {
+          btnUsd.classList.add('active');
+          btnBbd.classList.remove('active');
+          priceBeginner.innerText = 'USD $5';
+          pricePro.innerText = 'USD $10';
+        }
+      }
+
+      const agentDetails = {
+        general: {
+          title: 'General Agent features',
+          intro: 'Everyday, country-aware assistance across the ISLEAI experience.',
+          features: ['Conversational AI chat', 'Everyday questions and guidance', 'Country-aware Caribbean advice', 'Multilingual experience', 'Saved conversations', 'Agent selector', 'Text input on every plan', 'Image input from Beginner upward']
+        },
+        leisure: {
+          title: 'Leisure Agent features',
+          intro: 'Plan, book and manage Caribbean travel and shared experiences.',
+          features: ['Trip onboarding and personal dashboard', 'Accommodation and activity discovery', 'Accommodation and activity booking', 'Automatic booking support', 'Itinerary and trip calendar', 'Travel task list', 'Trip budget and spending tracker', 'Maps, directions and local recommendations', 'Reviews and travel surveys', 'Tourism challenges, points and leaderboards', 'Group trips, voting and shared activities', 'Shared budgets, expenses and group challenges']
+        },
+        bills: {
+          title: 'Bills Agent features',
+          intro: 'Manage household bills, savings, income and earning opportunities.',
+          features: ['Bill tracking, due dates and reminders', 'Monthly bill summary and bill-by-bill advice', 'Manual bill entry', 'Bill upload and OCR', 'Bill comparison and expense breakdowns', 'Water, electricity and gas analysis', 'Grocery receipt tracking and budget planner', 'Appliance cost calculator and check-ins', 'Income, cash-flow and spending-limit tracking', 'Savings tracker, goals and suggested transfers', 'Credit-health and improvement guidance', 'Side-hustle discovery and personalized business ideas', 'Business viability and launch guides', 'Saved plans, uploads and section-specific AI advice']
+        },
+        provider: {
+          title: 'Service Provider Dashboard features',
+          intro: 'Enterprise tools for tourism businesses and destination organizations.',
+          features: ['Property, room and activity listings', 'Photos, amenities, prices and rules', 'Availability, schedules and capacity', 'Booking management and calendars', 'Manual or automatic confirmations', 'Customer and guest review management', 'Custom feedback forms', 'Provider challenges and passes', 'Occupancy and utilization analytics', 'AI business and provider advice', 'Tourism entity directory and sector analytics', 'Destination challenge management and provider visibility']
+        }
+      };
+      const featureDialog = document.getElementById('featureDialog');
+      const featureDialogTitle = document.getElementById('featureDialogTitle');
+      const featureDialogIntro = document.getElementById('featureDialogIntro');
+      const featureDialogList = document.getElementById('featureDialogList');
+      document.querySelectorAll('.agent-feature-button').forEach((button) => {
+        button.addEventListener('click', () => {
+          const detail = agentDetails[button.dataset.agent];
+          featureDialogTitle.textContent = detail.title;
+          featureDialogIntro.textContent = detail.intro;
+          featureDialogList.replaceChildren(...detail.features.map((feature) => {
+            const item = document.createElement('li');
+            item.textContent = feature;
+            return item;
+          }));
+          featureDialog.showModal();
+        });
+      });
+      document.getElementById('featureDialogClose').addEventListener('click', () => featureDialog.close());
+      featureDialog.addEventListener('click', (event) => { if (event.target === featureDialog) featureDialog.close(); });
+    </script>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="footer-main">
+      <div class="footer-grid">
+        <section class="footer-about">
+          <div class="footer-brand">
+            <div>
+              <div class="footer-brand-text">CVG</div>
+              <div class="footer-subtitle">CariVentures Global</div>
+            </div>
+            <img src="assets/cariventures-globe.png" alt="">
+          </div>
+
+          <p>
+            At CariVentures Global, we're more than just a company; we're a catalyst for
+            change, empowering the Caribbean to embrace a smarter, more productive, and
+            truly sustainable future through artificial intelligence.
+          </p>
+        </section>
+
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="#about">About Us</a>
+          <a href="#about">Community</a>
+          <a href="#products">Products</a>
+          <a href="#contact">Contact</a>
+          <a href="https://isleai.org" target="_blank" rel="noopener">ISLEAI™</a>
+        </nav>
+
+        <section class="newsletter">
+          <h3>Join Our Newsletter</h3>
+
+          <form class="subscribe-form" id="newsletterForm">
+            <input type="email" aria-label="Email address" placeholder="Enter your email" required>
+            <button type="submit">Subscribe</button>
+          </form>
+
+          <p>We will send you updates to enhance your product management.</p>
+        </section>
+      </div>
+
+      <div class="footer-rule"></div>
+    </div>
+
+    <div class="copyright">© 2025 CariVentures Global, All Rights Reserved.</div>
+  </footer>
+
+  <button class="cookie-button" type="button" aria-label="Cookie settings">◉</button>
+
+  <script>
+    const menuButton = document.getElementById("menuButton");
+    const mainNav = document.getElementById("mainNav");
+
+    menuButton.addEventListener("click", () => {
+      const isOpen = mainNav.classList.toggle("open");
+      menuButton.setAttribute("aria-expanded", String(isOpen));
+    });
+
+    mainNav.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        mainNav.classList.remove("open");
+        menuButton.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    document.getElementById("newsletterForm").addEventListener("submit", (event) => {
+      event.preventDefault();
+      const button = event.currentTarget.querySelector("button");
+      button.textContent = "Thank you";
+      event.currentTarget.reset();
+    });
+
+    const revealObserver = new IntersectionObserver(
+      (entries, observer) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        });
+      },
+      { threshold: 0.12 }
+    );
+
+    document.querySelectorAll(".reveal").forEach((element) => {
+      revealObserver.observe(element);
+    });
+  </script>
+</body>
+</html>

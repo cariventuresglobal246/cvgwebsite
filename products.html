@@ -1,0 +1,660 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/png" href="assets/cariventures-globe.png">
+  <title>ISLEAI™ — CariVentures Global</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --ink: #080816;
+      --muted: #5e6470;
+      --cyan: #08a9d3;
+      --navy: #090a24;
+      --navy-2: #08162a;
+      --paper: #ffffff;
+      --off-white: #f6f7fa;
+      --line: rgba(255,255,255,.14);
+      --max-width: 1246px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: Inter, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .shell {
+      width: min(var(--max-width), calc(100% - 72px));
+      margin-inline: auto;
+    }
+
+    /* Header */
+    .site-header {
+      position: relative;
+      z-index: 20;
+      min-height: 51px;
+      border-top: 3px solid #11151b;
+      background: #fff;
+    }
+
+    .header-inner {
+      min-height: 46.5px;
+      padding-top: 10px;
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 36px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 22.5px;
+      justify-self: start;
+      font-size: 19.5px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .brand-mark {
+      position: relative;
+      width: 46.5px;
+      height: 46.5px;
+      overflow: hidden;
+      border-radius: 50%;
+      background:
+        radial-gradient(circle at 35% 32%, #4fe8ff 0 13%, transparent 14%),
+        radial-gradient(circle at 65% 67%, #006f8e 0 15%, transparent 16%),
+        linear-gradient(145deg, #071e4b, #00b5c9);
+      box-shadow: inset 0 0 0 2px rgba(255,255,255,.18);
+    }
+
+    .brand-mark::before,
+    .brand-mark::after {
+      content: "";
+      position: absolute;
+      left: -6px;
+      width: 58.5px;
+      height: 12px;
+      border-radius: 50%;
+      background: rgba(255,255,255,.82);
+      transform: rotate(-8deg);
+    }
+
+    .brand-mark::before { top: 12px; }
+    .brand-mark::after  { top: 27px; }
+
+    .main-nav {
+      display: flex;
+      align-items: center;
+      gap: 45px;
+      justify-content: center;
+      font-size: 15px;
+      font-weight: 600;
+    }
+
+    .main-nav a {
+      transition: color .2s ease;
+    }
+
+    .main-nav a:hover {
+      color: var(--cyan);
+    }
+
+    .header-cta {
+      justify-self: end;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-width: 150px;
+      height: 48px;
+      padding: 0 18px 0 12px;
+      border: 1px solid #f0dfbf;
+      border-radius: 1498.5px;
+      color: #302515;
+      background: #fffafa;
+      font-size: 13.5px;
+      font-weight: 700;
+      box-shadow: 0 7px 18px rgba(77,55,24,.18), 0 2px 5px rgba(77,55,24,.10);
+      transition: transform .2s ease, filter .2s ease;
+    }
+
+    .header-cta img { width: auto; height: 44px; object-fit: contain; }
+
+    .menu-button { display: none; width: 52.5px; height: 52.5px; border: 0; padding: 11px; background: transparent; cursor: pointer; }
+    .menu-button span, .menu-button::before, .menu-button::after { content: ""; display: block; width: 30px; height: 2px; margin: 7px auto; background: #0a0b14; }
+
+    .header-cta:hover,
+    .bottom-cta:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.05);
+    }
+
+    /* Intro title */
+    .intro {
+      padding: 96px 0 73.5px;
+      text-align: center;
+    }
+
+    .intro h1 {
+      margin: 0;
+      font-size: clamp(55.5px, 3.2vw, 72px);
+      line-height: 1.08;
+      letter-spacing: -.045em;
+      font-weight: 700;
+    }
+
+    .intro p {
+      width: min(780px, 100%);
+      margin: 24px auto 0;
+      font-size: 18px;
+      line-height: 1.85;
+      color: #181824;
+    }
+
+    /* Main product card */
+    .product-section {
+      padding-bottom: 34.5px;
+    }
+
+    .product-card {
+      position: relative;
+      overflow: hidden;
+      min-height: 0;
+      padding: 57px;
+      border-radius: 28.5px;
+      color: #fff;
+      background:
+        linear-gradient(110deg, rgba(11,11,40,.98), rgba(8,16,42,.98)),
+        var(--navy);
+    }
+
+    .product-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      opacity: .5;
+      background:
+        repeating-linear-gradient(
+          28deg,
+          transparent 0 61.5px,
+          rgba(120,135,201,.07) 63px 66px,
+          transparent 67.5px 127.5px
+        );
+      pointer-events: none;
+    }
+
+    .product-card::after {
+      content: "";
+      position: absolute;
+      width: 690px;
+      height: 690px;
+      top: 115.5px;
+      right: 49.5px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(0,170,216,.11), transparent 68%);
+      filter: blur(12px);
+      pointer-events: none;
+    }
+
+    .product-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1.08fr .92fr;
+      gap: 90px;
+      align-items: start;
+    }
+
+    .copy {
+      padding: 6px 0 0 0;
+      font-size: 17.3px;
+      line-height: 2;
+    }
+
+    .copy p {
+      max-width: 855px;
+      margin: 0 0 34.5px;
+      color: rgba(255,255,255,.93);
+    }
+
+    .learn-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 21px;
+      height: 63px;
+      margin-top: 19.5px;
+      padding: 0 25.5px;
+      border: 1px solid rgba(255,255,255,.33);
+      border-radius: 1498.5px;
+      font-size: 16.5px;
+      font-weight: 500;
+      transition: background .2s ease, border-color .2s ease, transform .2s ease;
+    }
+
+    .learn-btn:hover {
+      transform: translateY(-2px);
+      border-color: rgba(255,255,255,.7);
+      background: rgba(255,255,255,.08);
+    }
+
+    .arrow {
+      width: 24px;
+      height: 24px;
+    }
+
+    .visual {
+      justify-self: end;
+      width: 100%;
+      max-width: 769.5px;
+      padding-top: 0;
+    }
+
+    .visual-frame {
+      position: relative;
+      overflow: hidden;
+      width: 100%;
+      border-radius: 21px;
+      aspect-ratio: 1276 / 1344;
+      background: #f4f5f7;
+      box-shadow: 0 27px 82.5px rgba(0,0,0,.22);
+    }
+
+    .visual-frame img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center top;
+      opacity: 0;
+      transition: opacity .65s ease;
+    }
+
+    .visual-frame img.is-active { opacity: 1; }
+    .slider-dots { position: absolute; z-index: 3; left: 50%; bottom: 16px; display: flex; gap: 8px; transform: translateX(-50%); }
+    .slider-dot { width: 10px; height: 10px; padding: 0; border: 1px solid #fff; border-radius: 50%; background: rgba(8,10,36,.45); cursor: pointer; box-shadow: 0 1px 4px rgba(0,0,0,.25); }
+    .slider-dot.is-active { background: #08a9d3; }
+
+    /* Large spacer and final CTA */
+    .experience {
+      display: flex;
+      align-items: flex-start;
+      padding: 90px 0 110px;
+      background:
+        linear-gradient(180deg, #f6f7fa 0%, #fbfbfd 58%, #f6f7fb 100%);
+    }
+
+    .site-footer { color: #fff; background: linear-gradient(110deg, #070817, #07162a); }
+    .footer-main { padding: 76px 0 28px; }
+    .footer-grid { width: min(var(--max-width), calc(100% - 72px)); margin: 0 auto; display: grid; grid-template-columns: 1.35fr .65fr 1fr; gap: 70px; align-items: start; }
+    .footer-brand { display: flex; align-items: center; gap: 18px; margin-bottom: 23px; }
+    .footer-brand-text { font-size: 58px; line-height: .85; font-weight: 800; }
+    .footer-brand img { width: 58px; height: 58px; object-fit: contain; }
+    .footer-subtitle { margin-top: 8px; color: #08a9d3; font-size: 14px; }
+    .footer-about p, .newsletter p { color: rgba(255,255,255,.72); line-height: 1.8; }
+    .footer-links { display: grid; gap: 15px; }
+    .footer-links a:hover { color: #08a9d3; }
+    .newsletter h3 { margin-top: 0; }
+    .subscribe-form { display: flex; overflow: hidden; border-radius: 8px; background: #fff; }
+    .subscribe-form input { min-width: 0; flex: 1; border: 0; padding: 14px; font: inherit; }
+    .subscribe-form button { border: 0; padding: 0 18px; color: #021016; background: #08a9d3; font-weight: 700; cursor: pointer; }
+    .footer-rule { width: min(var(--max-width), calc(100% - 72px)); height: 1px; margin: 55px auto 0; background: rgba(255,255,255,.14); }
+    .copyright { padding: 23px; text-align: center; color: rgba(255,255,255,.65); font-size: 13px; }
+
+    .experience-inner {
+      width: 100%;
+      text-align: center;
+    }
+
+    .eyebrow {
+      margin: 0 0 27px;
+      color: #161632;
+      font-size: 16.5px;
+      font-weight: 500;
+      letter-spacing: .52em;
+      text-transform: uppercase;
+    }
+
+    .experience h2 {
+      margin: 0;
+      color: #070718;
+      font-size: clamp(78px, 5.45vw, 106.5px);
+      line-height: 1;
+      letter-spacing: -.05em;
+      font-weight: 700;
+    }
+
+    .bottom-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-width: 190px;
+      height: 54px;
+      margin-top: 52.5px;
+      padding: 0 33px;
+      border: 1px solid #f0dfbf;
+      border-radius: 1498.5px;
+      color: #302515;
+      background: #fffafa;
+      font-size: 15px;
+      font-weight: 700;
+      box-shadow: 0 7px 18px rgba(77,55,24,.18), 0 2px 5px rgba(77,55,24,.10);
+      transition: transform .2s ease, filter .2s ease;
+    }
+
+    .bottom-cta img { width: auto; height: 44px; object-fit: contain; }
+
+    /* Cookie badge */
+    .cookie-badge {
+      position: fixed;
+      z-index: 20;
+      left: 15px;
+      bottom: 15px;
+      display: grid;
+      width: 58.5px;
+      height: 58.5px;
+      place-items: center;
+      border: 3px solid #fff;
+      border-radius: 50%;
+      color: #fff;
+      background: #4053db;
+      box-shadow: 0 6px 21px rgba(0,0,0,.18);
+      font-size: 27px;
+    }
+
+    /* Responsive */
+    @media (max-width: 1350px) {
+      .header-inner {
+        grid-template-columns: 1fr auto auto;
+      }
+
+      .main-nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        display: none;
+        padding: 18px;
+        background: #fff;
+        box-shadow: 0 12px 24px rgba(0,0,0,.1);
+      }
+
+      .main-nav.is-open { display: flex; }
+      .menu-button { display: block; }
+
+      .product-card {
+        min-height: auto;
+      }
+
+      .product-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .visual {
+        justify-self: stretch;
+        max-width: none;
+      }
+
+      .experience {
+        padding: 80px 0 100px;
+      }
+
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 840px) {
+      .shell {
+        width: min(100% - 36px, var(--max-width));
+      }
+
+      .site-header {
+        min-height: 61px;
+      }
+
+      .brand {
+        gap: 15px;
+        font-size: 21px;
+      }
+
+      .brand-mark {
+        width: 42px;
+        height: 42px;
+      }
+
+      .header-cta {
+        min-width: 118px;
+        height: 42px;
+        gap: 7px;
+        padding: 0 13px 0 9px;
+        font-size: 12px;
+      }
+
+      .header-cta img { height: 38px; }
+      .header-inner { gap: 10px; }
+
+      .intro {
+        padding: 75px 0 54px;
+      }
+
+      .intro h1 {
+        font-size: 57px;
+      }
+
+      .intro p {
+        font-size: 16.5px;
+      }
+
+      .product-card {
+        padding: 37.5px 31.5px;
+        border-radius: 24px;
+      }
+
+      .product-grid {
+        gap: 52.5px;
+      }
+
+      .copy {
+        font-size: 16.5px;
+        line-height: 1.8;
+      }
+
+      .experience {
+        padding: 65px 0;
+      }
+
+      .eyebrow {
+        padding-inline: 30px;
+        font-size: 13.5px;
+        letter-spacing: .36em;
+      }
+
+      .experience h2 {
+        font-size: 72px;
+      }
+
+      .footer-grid { width: min(100% - 36px, var(--max-width)); grid-template-columns: 1fr; gap: 38px; }
+      .footer-rule { width: min(100% - 36px, var(--max-width)); }
+    }
+
+    @media (max-width: 520px) { .brand span { display: none; } .brand { gap: 0; } .menu-button { width: 42px; height: 42px; padding: 7px; } .experience h2 { font-size: 52px; } }
+  </style>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="CariVentures Global home">
+        <img src="assets/cariventures-globe.png" alt="" style="width: 42px; height: 42px; object-fit: contain;">
+        <span>CariVentures Global</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="products.html" aria-current="page">Products</a>
+        <a href="pricing.html">Pricing</a>
+      </nav>
+
+      <a class="header-cta" href="https://isleai.net" target="_blank" rel="noopener">
+        <img src="isle.png" alt="">
+        <span>Join Now</span>
+      </a>
+      <button class="menu-button" id="menuButton" type="button" aria-label="Open navigation" aria-expanded="false"><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div class="shell">
+        <h1>Introducing ISLEAI</h1>
+        <p>
+          We are proud to introduce ISLEAI™ (Intelligent Systems for<br>
+          Learning and Enterprise Artificial Intelligence)
+        </p>
+      </div>
+    </section>
+
+    <section class="product-section">
+      <div class="shell">
+        <article class="product-card">
+          <div class="product-grid">
+            <div class="copy">
+              <p>
+                This represents a breakthrough not only in local innovation but also in regional
+                self-determination within the rapidly evolving global AI landscape. Unlike imported
+                solutions, ISLEAI™ is rooted in the unique social, linguistic, cultural, and economic
+                context of our region. We aim to empower businesses, governments, and communities
+                with AI that understands the Caribbean because it was born here.
+              </p>
+
+              <p>
+                We invite you to stay engaged as we usher in a new chapter in Caribbean technological
+                leadership; one where our islands are not just consumers of innovation, but proud
+                creators of it. Together, we will build a smarter Caribbean through technology,
+                innovation, and education.
+              </p>
+
+              <a class="learn-btn" href="pricing.html">
+                <span>Learn More</span>
+                <svg class="arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 12h13M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+
+            <div class="visual">
+              <div class="visual-frame">
+                <img class="is-active" src="assets/isleai-activities-map.png" alt="ISLEAI Caribbean assistant showing bookable activities on a map">
+                <img src="assets/isleai-activities-list.png" alt="ISLEAI Caribbean assistant showing a list of bookable activities">
+                <div class="slider-dots" aria-label="Choose interface screenshot">
+                  <button class="slider-dot is-active" type="button" aria-label="Show map interface" aria-current="true"></button>
+                  <button class="slider-dot" type="button" aria-label="Show activity list interface"></button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="experience">
+      <div class="experience-inner">
+        <p class="eyebrow">Welcome to the future of AI in the Caribbean</p>
+        <h2>Experience ISLEAI™</h2>
+        <a class="bottom-cta" href="https://isleai.net" target="_blank" rel="noopener">
+          <img src="isle.png" alt="">
+          <span>Enter IsleAI</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="footer-main">
+      <div class="footer-grid">
+        <section class="footer-about">
+          <div class="footer-brand">
+            <div><div class="footer-brand-text">CVG</div><div class="footer-subtitle">CariVentures Global</div></div>
+            <img src="assets/cariventures-globe.png" alt="">
+          </div>
+          <p>At CariVentures Global, we're a catalyst for change, empowering the Caribbean to embrace a smarter, more productive and sustainable future through artificial intelligence.</p>
+        </section>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="pricing.html">Pricing</a>
+          <a href="https://isleai.org" target="_blank" rel="noopener">ISLEAI™</a>
+        </nav>
+        <section class="newsletter">
+          <h3>Join Our Newsletter</h3>
+          <form class="subscribe-form" id="newsletterForm"><input type="email" aria-label="Email address" placeholder="Enter your email" required><button type="submit">Subscribe</button></form>
+          <p>We will send you updates to enhance your product management.</p>
+        </section>
+      </div>
+      <div class="footer-rule"></div>
+    </div>
+    <div class="copyright">© 2025 CariVentures Global, All Rights Reserved.</div>
+  </footer>
+
+  <div class="cookie-badge" aria-hidden="true">◉</div>
+  <script>
+    const menuButton = document.getElementById('menuButton');
+    const mainNav = document.getElementById('mainNav');
+    menuButton.addEventListener('click', () => {
+      const open = mainNav.classList.toggle('is-open');
+      menuButton.setAttribute('aria-expanded', String(open));
+    });
+
+    const slides = [...document.querySelectorAll('.visual-frame > img')];
+    const dots = [...document.querySelectorAll('.slider-dot')];
+    let activeSlide = 0;
+    let sliderTimer;
+    function showSlide(index) {
+      activeSlide = index;
+      slides.forEach((slide, slideIndex) => slide.classList.toggle('is-active', slideIndex === index));
+      dots.forEach((dot, dotIndex) => {
+        dot.classList.toggle('is-active', dotIndex === index);
+        dot.setAttribute('aria-current', dotIndex === index ? 'true' : 'false');
+      });
+    }
+    function startSlider() {
+      clearInterval(sliderTimer);
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        sliderTimer = setInterval(() => showSlide((activeSlide + 1) % slides.length), 4500);
+      }
+    }
+    dots.forEach((dot, index) => dot.addEventListener('click', () => { showSlide(index); startSlider(); }));
+    startSlider();
+    document.getElementById('newsletterForm').addEventListener('submit', (event) => event.preventDefault());
+  </script>
+</body>
+</html>
